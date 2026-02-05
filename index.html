@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nintendo Customer Support - Voice Demo</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #E60012 0%, #8B0000 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 800px;
+            width: 90%;
+        }
+        
+        h1 {
+            color: #E60012;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        
+        .demo-instructions {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            text-align: left;
+        }
+        
+        .demo-instructions h3 {
+            color: #E60012;
+            margin-top: 0;
+        }
+        
+        .demo-instructions ul {
+            line-height: 1.8;
+        }
+        
+        #widget-container {
+            margin-top: 30px;
+            min-height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .logo {
+            width: 120px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Nintendo Customer Support</h1>
+        <p class="subtitle">Voice AI Demo - ElevenLabs Agents Platform</p>
+        
+        <div class="demo-instructions">
+            <h3>Try These Demo Scenarios:</h3>
+            <ul>
+                <li><strong>Power Issue:</strong> "My Switch won't turn on"</li>
+                <li><strong>WiFi Problem:</strong> "I can't connect to the internet"</li>
+                <li><strong>Joy-Con Issue:</strong> "My controller has drift"</li>
+                <li><strong>Account Help:</strong> "How do I reset my password?"</li>
+                <li><strong>Order Status:</strong> "Where is my order #12345?"</li>
+            </ul>
+        </div>
+        
+        <div id="widget-container">
+            <!-- ElevenLabs widget will appear here -->
+            <elevenlabs-convai agent-id="agent_1901kgnmrnxzerdbt5refb3zz1qd"></elevenlabs-convai>
+        </div>
+    </div>
+    
+    <script src="https://elevenlabs.io/convai-widget/index.js" async type="text/javascript"></script>
+</body>
+</html>
